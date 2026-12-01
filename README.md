@@ -20,6 +20,8 @@ For each entity added to a wave, the plugin directly injects heat into the entit
 
 Settings live in `Plugins\config\WaveOptimiser.ini`, created on first launch.
 
+Turning WaveOptimiser off in its settings while wave work is still waiting finishes all of it at once (a short pause is possible), then wave calls go straight to the game.
+
 ---
 
 ## When a game update moved something
@@ -32,6 +34,8 @@ A game build the loader has no version object map rows for yet turns off the plu
 ---
 
 ## Installation
+
+You can install and update WaveOptimiser from the mod loader's Browse list. To install by hand instead:
 
 1. Download the latest release from the [Releases page](../../releases/latest):
    - **Client:** `WaveOptimiser_Plugin-Client-*.zip`

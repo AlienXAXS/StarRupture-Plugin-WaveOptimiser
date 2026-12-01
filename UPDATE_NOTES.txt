@@ -2,3 +2,4 @@
 - Every game address and member offset now comes from the loader's version object map. On a game build the version map has no row for, the feature that needs it turns itself off
 - You can now install and update it from the mod loader's Browse list.
 - Turning WaveOptimiser off in its settings while wave work is still waiting now finishes all of it at once (a short pause is possible), then wave calls go straight to the game
+- The debug panel now greys out the parts of a feature that is turned off and says so, instead of hiding them; the heat tool buttons are greyed out when that feature is off
