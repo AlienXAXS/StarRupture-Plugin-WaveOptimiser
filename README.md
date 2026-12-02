@@ -45,13 +45,13 @@ You can install and update WaveOptimiser from the mod loader's Browse list. To i
 
 3. After the first launch, edit `Plugins\config\WaveOptimiser.ini` and confirm `Enabled=true`.
 
-> **Requires [StarRupture-ModLoader](https://github.com/AlienXAXS/StarRupture-ModLoader) v1.23.0 or later** to be installed first.
+> **Requires [StarRupture-ModLoader](https://github.com/StarRupture-ModLoader/StarRupture-ModLoader) v1.23.0 or later** to be installed first.
 
 ---
 
 ## Troubleshooting
 
-Found a bug? [Report it on GitHub](https://github.com/AlienXAXS/StarRupture-Plugin-WaveOptimiser/issues) and attach your `ModLoader.log` (in `<game>\StarRupture\Binaries\Win64\ModLoader\Logs\`).
+Found a bug? [Report it on GitHub](https://github.com/StarRupture-ModLoader/StarRupture-Plugin-WaveOptimiser/issues) and attach your `ModLoader.log` (in `<game>\StarRupture\Binaries\Win64\ModLoader\Logs\`).
 
 | Problem | Solution |
 |---|---|
@@ -62,7 +62,7 @@ Found a bug? [Report it on GitHub](https://github.com/AlienXAXS/StarRupture-Plug
 
 ## Building from Source
 
-Requires Visual Studio 2022 and the [StarRupture-Plugin-SDK](https://github.com/AlienXAXS/StarRupture-Plugin-SDK).
+Requires Visual Studio 2022 and the [StarRupture-Plugin-SDK](https://github.com/StarRupture-ModLoader/StarRupture-Plugin-SDK).
 
 Clone the repo, open the `.sln` file, and build one of the following configurations:
 
