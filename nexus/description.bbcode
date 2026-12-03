@@ -26,6 +26,8 @@ This is especially beneficial for large factories and long-running save files.
 
 [size=5][b]Installation[/b][/size]
 
+You can now install and update it from the ModLoader's Browse list.
+
 [list=1]
 [*]Download the correct file from the [b]Files[/b] tab.
 [list]
@@ -43,6 +45,16 @@ This is especially beneficial for large factories and long-running save files.
 [i]"Plugins\config\WaveOptimiser.ini"[/i][/*]
 [/list][line]
 
+[size=5][b]Requirements[/b][/size]
+
+[list]
+[*]StarRupture
+[/*]
+[*][url=https://www.nexusmods.com/starrupture/mods/89]AlienX's Mod Loader[/url], v1.23.0 or newer
+[/*]
+[/list]
+[line]
+
 [size=5][b]Configuration[/b][/size]
 
 Config file:
@@ -50,6 +62,19 @@ Config file:
 [i]"Plugins\config\WaveOptimiser.ini"[/i]
 
 The configuration file is generated automatically on first launch.
+
+Turning WaveOptimiser off in its settings while wave work is still waiting finishes all of it at once (a short pause is possible), then wave calls go straight to the game.
+
+[line]
+
+[size=5][b]When a game update moved something[/b][/size]
+
+A game build the loader has no version map rows for yet turns off the feature that needs them. The rest of the plugin keeps working:
+
+[list]
+[*][b]Rupture heat batching[/b] — new wave calls go straight to the game, as in the unmodified game.[/*]
+[*][b]Heat tools[/b] — the reset and heat-readout buttons are greyed out and sampling does not run.[/*]
+[/list]
 
 [line]
 
