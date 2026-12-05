@@ -6,6 +6,7 @@
 #include "ChimeraMassCommon_structs.hpp"
 #include "MassActors_structs.hpp"
 #include "plugin_map.h"
+#include "object_ref.h"
 
 #include <cstdint>
 #include <cstring>
@@ -94,7 +95,8 @@ namespace WaveOptimiserFields
 	inline SDK::AActor* ActorOf(const void* fragment)
 	{
 		const auto* weak = FragmentActor.In(fragment);
-		return weak ? weak->Get() : nullptr;
+		// The weak pointer still hands back an actor that is being destroyed.
+		return weak ? ObjectRef<SDK::AActor>(weak->Get()).Get() : nullptr;
 	}
 
 	// The {object index, serial number} identity of the actor in a
